@@ -1,8 +1,8 @@
 <div align="center">
 
-# Halo, saya Muhammad Aulia Fikri AlFathin 👋
+# Hello, I’m Muhammad Aulia Fikri AlFathin 👋  
 
-**Pengembang aplikasi dan web yang suka membangun produk dari ide hingga implementasi.**
+**Android App and Web Developer.**
 
 [![GitHub followers](https://img.shields.io/github/followers/FiamzRrn?style=for-the-badge&logo=github)](https://github.com/FiamzRrn)
 [![GitHub Profile Views](https://komarev.com/ghpvc/?username=FiamzRrn&style=for-the-badge&color=blueviolet)](https://github.com/FiamzRrn)
