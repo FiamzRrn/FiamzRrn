@@ -9,13 +9,13 @@
 
 </div>
 
-## Tentang Saya
+## About Me
 
 I work on cross-platform projects, ranging from native Android applications and interactive websites to data analysis and prediction using Python. I am interested in software development that offers real-world utility, structured data, and a simple user experience.
 
-## Proyek Unggulan
+## Projects Highlights
 
-| Proyek | Deskripsi | Teknologi |
+| Project | Description | Technology |
 |---|---|---|
 | [**MotoSync**](https://github.com/FiamzRrn/MotoSync-App) | Android application for room touring, data synchronization, and Supabase integration. | Kotlin, XML, Supabase, Gradle |
 | [**CafeMatch**](https://github.com/FiamzRrn/cafematch) | An expert system for cafe recommendations in Semarang City, featuring forward chaining, location filtering, and an interactive map. | JavaScript, HTML, CSS, Leaflet |
@@ -30,7 +30,7 @@ I work on cross-platform projects, ranging from native Android applications and 
 - ☕ [CafeMatch](https://cafematch-wheat.vercel.app)
 - 🏫 [Classroom](https://classroom-html-red.vercel.app)
 
-## Teknologi
+## Technology
 
 **Mobile & Backend**
 
