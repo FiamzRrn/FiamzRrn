@@ -11,18 +11,18 @@
 
 ## Tentang Saya
 
-Saya mengerjakan proyek lintas platform, mulai dari aplikasi Android native, website interaktif, hingga analisis dan prediksi data dengan Python. Saya tertarik pada pengembangan perangkat lunak yang punya kegunaan nyata, data terstruktur, dan pengalaman pengguna yang sederhana.
+I work on cross-platform projects, ranging from native Android applications and interactive websites to data analysis and prediction using Python. I am interested in software development that offers real-world utility, structured data, and a simple user experience.
 
 ## Proyek Unggulan
 
 | Proyek | Deskripsi | Teknologi |
 |---|---|---|
-| [**MotoSync**](https://github.com/FiamzRrn/MotoSync-App) | Aplikasi Android untuk room touring, sinkronisasi data, dan integrasi Supabase. | Kotlin, XML, Supabase, Gradle |
-| [**CafeMatch**](https://github.com/FiamzRrn/cafematch) | Sistem pakar rekomendasi kafe di Kota Semarang dengan forward chaining, filter lokasi, dan peta interaktif. | JavaScript, HTML, CSS, Leaflet |
-| [**F1 Podium Prediction**](https://github.com/FiamzRrn/f1-prediction) | Pipeline machine learning untuk memproses data Formula 1 dan memprediksi podium melalui API Flask. | Python, XGBoost, Flask |
-| [**Portofolio**](https://github.com/FiamzRrn/porto-website) | Website portofolio pribadi yang responsif dan interaktif. | React, TypeScript, Vite |
-| [**Classroom**](https://github.com/FiamzRrn/classroom-html) | Antarmuka web pembelajaran dengan halaman autentikasi, dashboard, dan JavaScript. | HTML, CSS, JavaScript, PHP |
-| [**Cuaca Python**](https://github.com/FiamzRrn/Cuaca-python) | Eksperimen Python untuk menampilkan atau memproses informasi cuaca. | Python |
+| [**MotoSync**](https://github.com/FiamzRrn/MotoSync-App) | Android application for room touring, data synchronization, and Supabase integration. | Kotlin, XML, Supabase, Gradle |
+| [**CafeMatch**](https://github.com/FiamzRrn/cafematch) | An expert system for cafe recommendations in Semarang City, featuring forward chaining, location filtering, and an interactive map. | JavaScript, HTML, CSS, Leaflet |
+| [**F1 Podium Prediction**](https://github.com/FiamzRrn/f1-prediction) | A machine learning pipeline for processing Formula 1 data and predicting podium finishes via a Flask API. | Python, XGBoost, Flask |
+| [**Portofolio**](https://github.com/FiamzRrn/porto-website) | Responsive and interactive personal portfolio website. | React, TypeScript, Vite |
+| [**Classroom**](https://github.com/FiamzRrn/classroom-html) | Learning web interface featuring an authentication page, a dashboard, and JavaScript. | HTML, CSS, JavaScript, PHP |
+| [**Cuaca Python**](https://github.com/FiamzRrn/Cuaca-python) | Python experiments for displaying or processing weather information. | Python |
 
 ## Live Projects
 
@@ -62,9 +62,3 @@ Saya mengerjakan proyek lintas platform, mulai dari aplikasi Android native, web
 </div>
 
 ---
-
-<div align="center">
-
-Terima kasih sudah mampir! Jelajahi repository saya atau temukan saya di **[GitHub](https://github.com/FiamzRrn)**.
-
-</div>
