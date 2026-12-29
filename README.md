@@ -60,5 +60,4 @@ I work on cross-platform projects, ranging from native Android applications and 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FiamzRrn&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
-
 ---
