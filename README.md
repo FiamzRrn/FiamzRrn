@@ -1,12 +1,13 @@
 <div align="center">
+  <h1>Hello, I’m Muhammad Aulia Fikri AlFathin 👋</h1>
+  <p><strong>Android App and Web Developer.</strong></p>
 
-# Hello, I’m Muhammad Aulia Fikri AlFathin 👋  
-
-**Android App and Web Developer.**
-
-[![GitHub followers](https://img.shields.io/github/followers/FiamzRrn?style=for-the-badge&logo=github)](https://github.com/FiamzRrn)
-[![GitHub Profile Views](https://komarev.com/ghpvc/?username=FiamzRrn&style=for-the-badge&color=blueviolet)](https://github.com/FiamzRrn)
-
+  <a href="https://github.com/FiamzRrn">
+    <img src="https://img.shields.io/github/followers/FiamzRrn?style=for-the-badge&amp;logo=github" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/FiamzRrn">
+    <img src="https://komarev.com/ghpvc/?username=FiamzRrn&amp;style=for-the-badge&amp;color=blueviolet" alt="GitHub Profile Views" />
+  </a>
 </div>
 
 ## About Me
@@ -20,13 +21,13 @@ I work on cross-platform projects, ranging from native Android applications and 
 | [**MotoSync**](https://github.com/FiamzRrn/MotoSync-App) | Android application for room touring, data synchronization, and Supabase integration. | Kotlin, XML, Supabase, Gradle |
 | [**CafeMatch**](https://github.com/FiamzRrn/cafematch) | An expert system for cafe recommendations in Semarang City, featuring forward chaining, location filtering, and an interactive map. | JavaScript, HTML, CSS, Leaflet |
 | [**F1 Podium Prediction**](https://github.com/FiamzRrn/f1-prediction) | A machine learning pipeline for processing Formula 1 data and predicting podium finishes via a Flask API. | Python, XGBoost, Flask |
-| [**Portofolio**](https://github.com/FiamzRrn/porto-website) | Responsive and interactive personal portfolio website. | React, TypeScript, Vite |
+| [**Portfolio**](https://github.com/FiamzRrn/porto-website) | Responsive and interactive personal portfolio website. | React, TypeScript, Vite |
 | [**Classroom**](https://github.com/FiamzRrn/classroom-html) | Learning web interface featuring an authentication page, a dashboard, and JavaScript. | HTML, CSS, JavaScript, PHP |
 | [**Cuaca Python**](https://github.com/FiamzRrn/Cuaca-python) | Python experiments for displaying or processing weather information. | Python |
 
 ## Live Projects
 
-- 🌐 [Portofolio](https://porto-website-sigma.vercel.app)
+- 🌐 [Portfolio](https://porto-website-sigma.vercel.app)
 - ☕ [CafeMatch](https://cafematch-wheat.vercel.app)
 - 🏫 [Classroom](https://classroom-html-red.vercel.app)
 
@@ -55,9 +56,6 @@ I work on cross-platform projects, ranging from native Android applications and 
 ## GitHub Stats
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FiamzRrn&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FiamzRrn&layout=compact&theme=tokyonight&hide_border=true)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=FiamzRrn&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FiamzRrn&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="Top Languages" />
 </div>
----
