@@ -3,10 +3,10 @@
   <p><strong>Android App and Web Developer.</strong></p>
 
   <a href="https://github.com/FiamzRrn">
-    <img src="https://img.shields.io/github/followers/FiamzRrn?style=for-the-badge&amp;logo=github" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/FiamzRrn?style=for-the-badge&logo=github" alt="GitHub followers" />
   </a>
   <a href="https://github.com/FiamzRrn">
-    <img src="https://komarev.com/ghpvc/?username=FiamzRrn&amp;style=for-the-badge&amp;color=blueviolet" alt="GitHub Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=FiamzRrn&style=for-the-badge&color=blueviolet" alt="GitHub Profile Views" />
   </a>
 </div>
 
@@ -16,20 +16,24 @@ I work on cross-platform projects, ranging from native Android applications and 
 
 ## Projects Highlights
 
+<!-- PROJECTS:START -->
 | Project | Description | Technology |
 |---|---|---|
-| [**MotoSync**](https://github.com/FiamzRrn/MotoSync-App) | Android application for room touring, data synchronization, and Supabase integration. | Kotlin, XML, Supabase, Gradle |
-| [**CafeMatch**](https://github.com/FiamzRrn/cafematch) | An expert system for cafe recommendations in Semarang City, featuring forward chaining, location filtering, and an interactive map. | JavaScript, HTML, CSS, Leaflet |
-| [**F1 Podium Prediction**](https://github.com/FiamzRrn/f1-prediction) | A machine learning pipeline for processing Formula 1 data and predicting podium finishes via a Flask API. | Python, XGBoost, Flask |
-| [**Portfolio**](https://github.com/FiamzRrn/porto-website) | Responsive and interactive personal portfolio website. | React, TypeScript, Vite |
-| [**Classroom**](https://github.com/FiamzRrn/classroom-html) | Learning web interface featuring an authentication page, a dashboard, and JavaScript. | HTML, CSS, JavaScript, PHP |
-| [**Cuaca Python**](https://github.com/FiamzRrn/Cuaca-python) | Python experiments for displaying or processing weather information. | Python |
+| [**WP Audit Dashboard**](https://github.com/FiamzRrn/audit-article_system) | Dashboard for auditing WordPress articles, SEO, and GEO readiness. | JavaScript, CSS |
+| [**CafeMatch**](https://github.com/FiamzRrn/cafematch) | An expert system for cafe recommendations in Semarang City, featuring forward chaining, location filtering, and an interactive map. | HTML, JavaScript |
+| [**Classroom**](https://github.com/FiamzRrn/classroom-html) | Learning web interface featuring an authentication page, a dashboard, and JavaScript. | HTML, JavaScript |
+| [**MotoSync**](https://github.com/FiamzRrn/MotoSync-App) | Android application for room touring, data synchronization, and Supabase integration. | Kotlin, PLpgSQL |
+| [**F1 Podium Prediction**](https://github.com/FiamzRrn/f1-prediction) | A machine learning pipeline that processes Formula 1 data and predicts podium finishes through a Flask API. | Python |
+| [**Cuaca Python**](https://github.com/FiamzRrn/Cuaca-python) | Python experiments for displaying and processing weather information. | Python |
+<!-- PROJECTS:END -->
 
 ## Live Projects
 
-- 🌐 [Portfolio](https://porto-website-sigma.vercel.app)
+<!-- LIVE:START -->
+- 📊 [WP Audit Dashboard](https://audit-articlesystem.vercel.app)
 - ☕ [CafeMatch](https://cafematch-wheat.vercel.app)
 - 🏫 [Classroom](https://classroom-html-red.vercel.app)
+<!-- LIVE:END -->
 
 ## Technology
 
@@ -56,6 +60,12 @@ I work on cross-platform projects, ranging from native Android applications and 
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FiamzRrn&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FiamzRrn&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FiamzRrn&theme=tokyonight" alt="Profile Summary" />
+  <br />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FiamzRrn&theme=tokyonight" alt="Top Languages by Repo" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FiamzRrn&theme=tokyonight" alt="Top Languages by Commit" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=FiamzRrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FiamzRrn&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
